@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "aternos bot",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "aternosbot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "BAMBIMBAM.aternos.me",
+    "port": 58769,
     "version": "",
     "try-creative": false
   },
